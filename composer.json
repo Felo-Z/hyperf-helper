@@ -1,0 +1,62 @@
+{
+  "name": "felo-z/hyperf-helper",
+  "description": "Hyperf helper - global logging and helper functions",
+  "type": "library",
+  "keywords": [
+    "hyperf",
+    "helper",
+    "logger",
+    "command",
+    "console"
+  ],
+  "homepage": "https://github.com/Felo-Z/hyperf-helper",
+  "license": "MIT",
+  "authors": [
+    {
+      "name": "FeloZ",
+      "email": "1538193053@qq.com"
+    }
+  ],
+  "support": {
+    "issues": "https://github.com/Felo-Z/hyperf-helper/issues",
+    "source": "https://github.com/Felo-Z/hyperf-helper"
+  },
+  "require": {
+    "php": "^8.2",
+    "hyperf/collection": "^3.2",
+    "hyperf/context": "^3.2",
+    "hyperf/contract": "^3.2",
+    "hyperf/logger": "^3.2",
+    "hyperf/stringable": "^3.2",
+    "hyperf/support": "^3.2",
+    "nesbot/carbon": "^2.0 || ^3.0",
+    "psr/container": "^1.0 || ^2.0",
+    "symfony/console": "^6.0 || ^7.0"
+  },
+  "suggest": {
+    "hyperf/cache": "Required to use cache() helper (~3.2.0)",
+    "hyperf/command": "Required to use command() helper (~3.2.0)",
+    "hyperf/database": "Required to use blank() with Model (~3.2.0)",
+    "hyperf/event": "Required to use event() helper (~3.2.0)",
+    "hyperf/http-message": "Required to use cookie() and response() helpers (~3.2.0)",
+    "hyperf/http-server": "Required to use request(), response() and get_client_ip() helpers (~3.2.0)",
+    "hyperf/session": "Required to use session() helper (~3.2.0)",
+    "hyperf/validation": "Required to use validator() helper (~3.2.0)"
+  },
+  "autoload": {
+    "psr-4": {
+      "FeloZ\\HyperfHelper\\": "src"
+    },
+    "files": [
+      "src/helpers.php"
+    ]
+  },
+  "autoload-dev": {
+    "psr-4": {
+      "Tests\\": "tests"
+    }
+  },
+  "config": {
+    "allow-plugins": true
+  }
+}
